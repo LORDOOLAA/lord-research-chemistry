@@ -4,7 +4,7 @@ Twenty-one agent skills for a chemistry project, on top of the shared research p
 
 It is for a medicinal or computational chemist, a drug-discovery team, or an analytical lab: hit finding, property prediction, docking, MD, NMR and MS processing, method validation, and the robots and notebooks that record it all. The path from a SMILES string to a validated assay runs through skills that are here, and the ones that are not are named below.
 
-The twenty-one field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The twenty-one field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `15403be` (15403beb72fd8040e8bab6fa35b6fd0b1e7aa45b).
 
 ## Start
 
